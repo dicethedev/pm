@@ -3,11 +3,11 @@
 This table is automatically updated based on issues in the ethereum/pm repo.
 A breakout is considered "active" if it has a meeting date within the past 3 months.
 
-*Last updated: 2026-12-21 16:22 UTC (updated weekly)*
+*Last updated: 2026-12-28 17:19 UTC (updated weekly)*
 
 | Call Series | Facilitator | Latest | Issue |
 |-------------|-------------|--------|-------|
-| EIP Editing Office Hour | [@poojaranjan](https://github.com/poojaranjan) | 2026-12-15 | [Link](https://github.com/ethereum/pm/issues/2350) |
+| EIP Editing Office Hour | [@poojaranjan](https://github.com/poojaranjan) | 2026-12-29 | [Link](https://github.com/ethereum/pm/issues/2359) |
 | EIPIP Meeting | [@poojaranjan](https://github.com/poojaranjan) | 2027-01-20 | [Link](https://github.com/ethereum/pm/issues/2337) |
 | Encrypt the Mempool | [@jflo](https://github.com/jflo) | 2026-12-09 | [Link](https://github.com/ethereum/pm/issues/2332) |
 | FOCIL Breakout | [@jihoonsong](https://github.com/jihoonsong) | 2026-12-08 | [Link](https://github.com/ethereum/pm/issues/2329) |
